@@ -1,1 +1,1 @@
-https://github.com/Liutianlon/python_img.git
+从实践中来，到实践中去。
